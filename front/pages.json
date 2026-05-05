@@ -1,0 +1,367 @@
+{
+	"pages": [ {
+		"path": "pages/index/index",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "首页"
+		}
+	},{
+		"path": "pages/login/login",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "登录"
+		}
+	}, {
+		"path": "pages/register/register",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "注册"
+		}
+	}, {
+		"path": "pages/forget/forget",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "忘记密码"
+		}
+	}, {
+		"path": "pages/center/center",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "我的"
+		}
+	}, {
+		"path": "pages/user-info/user-info",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "用户信息"
+		}
+	}
+	, {
+		"path": "pages/chat/chat",
+		"style": {
+			"navigationBarTitleText": "在线咨询"
+		}
+	}
+	, {
+		"path": "pages/shop-recharge/recharge",
+		"style": {
+			"navigationBarTitleText": "用户充值"
+		}
+	},{
+		"path": "pages/shop-recharge/pay-confirm",
+		"style": {
+				"navigationBarTitleText": "选择充值方式"
+		}
+	}
+	,{
+		"path": "pages/shop-cart/shop-cart",
+		"style": {
+			"navigationBarTitleText": "购物车"
+		}
+	}, {
+		"path": "pages/shop-order-confirm/shop-order-confirm",
+		"style": {
+			"navigationBarTitleText": "订单确认"
+		}
+	}, {
+		"path": "pages/shop-address/shop-address",
+		"style": {
+			"navigationBarTitleText": "我的地址"
+		}
+	}, {
+		"path": "pages/shop-address-detail/shop-address-detail",
+		"style": {
+			"navigationBarTitleText": "地址详情"
+		}
+	}, {
+		"path": "pages/shop-order/shop-order",
+		"style": {
+			"navigationBarTitleText": "我的订单"
+		}
+	}, {
+		"path": "pages/shop-order/logistics",
+		"style": {
+			"navigationBarTitleText": "物流信息"
+		}
+	}
+	, {
+		"path": "pages/news-detail/news-detail",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "平台公告详情"
+		}
+	}
+	,{
+		"path": "pages/yonghu/list",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "用户"
+		}
+	},{
+		"path": "pages/yonghu/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "用户"
+		}
+	}
+	,{
+		"path": "pages/yonghu/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "用户"
+		}
+	}
+	,{
+		"path": "pages/shangpinleixing/list",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "商品类型"
+		}
+	},{
+		"path": "pages/shangpinleixing/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "商品类型"
+		}
+	}
+	,{
+		"path": "pages/shangpinleixing/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "商品类型"
+		}
+	}
+	,{
+		"path": "pages/xianzhishangpin/list",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "闲置商品"
+		}
+	},{
+		"path": "pages/xianzhishangpin/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "闲置商品"
+		}
+	}
+	,{
+		"path": "pages/xianzhishangpin/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "闲置商品"
+		}
+	}
+	,{
+		"path": "pages/news/list",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "平台公告"
+		}
+	},{
+		"path": "pages/news/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "平台公告"
+		}
+	}
+	, {
+		"path": "pages/forum-index/forum-index",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "交流论坛"
+		}
+	}, {
+		"path": "pages/forum-detail/forum-detail",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "交流论坛发帖详情"
+		}
+	}, {
+		"path": "pages/forum-reply/forum-reply",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "回复评论"
+		}
+	}, {
+		"path": "pages/forum-list/list",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "我的发布"
+		}
+	}, {
+		"path": "pages/forum-my/forum-my",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "我的发布"
+		}
+	}, {
+		"path": "pages/forum-add-or-update/forum-add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "我的发布"
+		}
+	}
+	,{
+		"path": "pages/chargerecord/list",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "充值记录表"
+		}
+	},{
+		"path": "pages/chargerecord/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "充值记录表"
+		}
+	}
+	,{
+		"path": "pages/chargerecord/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "充值记录表"
+		}
+	}
+	,{
+		"path": "pages/storeup/list",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "收藏表"
+		}
+	},{
+		"path": "pages/storeup/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "收藏表"
+		}
+	}
+	,{
+		"path": "pages/storeup/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "收藏表"
+		}
+	}
+	,{
+		"path": "pages/users/list",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "管理员"
+		}
+	},{
+		"path": "pages/users/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "管理员"
+		}
+	}
+	,{
+		"path": "pages/users/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "管理员"
+		}
+	}
+	,{
+		"path": "pages/discussxianzhishangpin/list",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "闲置商品评论"
+		}
+	},{
+		"path": "pages/discussxianzhishangpin/add-or-update",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "闲置商品评论"
+		}
+	}
+	,{
+		"path": "pages/discussxianzhishangpin/detail",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white",
+			"navigationBarTitleText": "闲置商品评论"
+		}
+	}
+	,{
+		"path": "common/linkOthers/linkOthers",
+		"style": {
+			"navigationBarBackgroundColor": "#174ADD",
+			"navigationBarTextStyle": "white"
+		}
+	}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "基于安卓的校园二手交易系统",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	"tabBar": {
+		"color": "#323232",
+		"selectedColor": "#174ADD",
+		"borderStyle": "white",
+		"backgroundColor": "#F6F8FE",
+		"list": [
+			{
+				"pagePath": "pages/index/index",
+				"iconPath": "static/tabs/index.png",
+				"selectedIconPath": "static/tabs/index1.png",
+				"text": "首页"
+			}
+			
+
+			,{
+				"pagePath": "pages/xianzhishangpin/list",
+				"iconPath": "/static/tabs/icon1.png",
+				"selectedIconPath": "/static/tabs/icon1_act.png",
+				"text": "闲置商品"
+			}
+
+
+
+
+
+			,{
+				"pagePath": "pages/center/center",
+				"iconPath": "static/tabs/mine.png",
+				"selectedIconPath": "static/tabs/mine1.png",
+				"text": "我的"
+			}
+		]
+	}
+}
